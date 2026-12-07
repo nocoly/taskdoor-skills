@@ -29,6 +29,9 @@ For a private or sandbox deployment, add `--server <origin>` to `taskdoor login`
   from a selected discussion or from a request submitted in the subtask list. The application provides
   the parent task context and handles confirmation and saving.
 
+- [`agentdoor-task-status-analyzer`](skills/agentdoor-task-status-analyzer/SKILL.md): analyze task
+  status, next actions, effort, and evidence-backed progress with a connected TaskDoor MCP.
+
 The creation skill includes task goals, completion criteria, due dates, execution tips and effort
 estimates. It asks at most three multiple-choice questions when a key detail is missing, points out
 existing tasks that look like duplicates or could be the parent, and writes user-facing text in the
